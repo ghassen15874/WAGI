@@ -20,6 +20,8 @@ from .routes import settings as settings_router
 from .routes import users as users_router
 from . import db  # Ensure DB is initialized on startup
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="WAGI — AI Website Builder",
     description="Full-stack React+Vite+Express project generator powered by LLMs",
